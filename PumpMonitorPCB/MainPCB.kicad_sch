@@ -1451,7 +1451,7 @@
 			(uuid "3993fbbb-ce5b-4e86-9d72-21d0ff049bf4")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2/519408a1-89cc-4bd2-9b7b-cb03d2ff4d33"
 					(reference "#FLG03")
 					(unit 1)

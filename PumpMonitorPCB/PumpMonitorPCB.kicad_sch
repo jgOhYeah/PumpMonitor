@@ -2657,7 +2657,7 @@
 			(uuid "2d4c2c53-e575-42c7-a675-4574c16dcb98")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2"
 					(reference "#J1")
 					(unit 1)
@@ -2727,7 +2727,7 @@
 			(uuid "1e3371e5-a413-4e12-8317-0ea776309884")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2"
 					(reference "#CB1")
 					(unit 1)
@@ -2828,7 +2828,7 @@
 			(uuid "ff1d8ca0-3b08-4ade-be0f-75c048a738e0")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2"
 					(reference "#MainPCB1")
 					(unit 1)
@@ -2983,7 +2983,7 @@
 			(uuid "ac04291d-c049-4489-8511-cc8d2bd08bce")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2"
 					(reference "#K1")
 					(unit 1)
@@ -3049,7 +3049,7 @@
 			(uuid "481fadf1-8565-4978-b2b4-6d33cac7d4f4")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2"
 					(reference "#FLG01")
 					(unit 1)
@@ -3119,7 +3119,7 @@
 			(uuid "4413d68a-951b-4223-b7db-366c0a845044")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2"
 					(reference "#J2")
 					(unit 1)

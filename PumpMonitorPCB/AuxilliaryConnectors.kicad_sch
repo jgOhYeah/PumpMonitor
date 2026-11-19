@@ -5245,7 +5245,7 @@
 			(uuid "7377d267-2ab5-48b6-aae5-f5e9ae3f61f6")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2/519408a1-89cc-4bd2-9b7b-cb03d2ff4d33/91bf94f0-7f00-44b4-9278-0ffa2bbc6ab6"
 					(reference "D10")
 					(unit 1)
@@ -6058,7 +6058,7 @@
 			(uuid "073ec3f8-134c-4eb1-838b-51af6628335d")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2/519408a1-89cc-4bd2-9b7b-cb03d2ff4d33/91bf94f0-7f00-44b4-9278-0ffa2bbc6ab6"
 					(reference "#PWR066")
 					(unit 1)
@@ -6201,7 +6201,7 @@
 			(uuid "a37e3dbe-385b-4dbc-b32f-71482eaa5cd8")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2/519408a1-89cc-4bd2-9b7b-cb03d2ff4d33/91bf94f0-7f00-44b4-9278-0ffa2bbc6ab6"
 					(reference "#PWR082")
 					(unit 1)
@@ -7624,7 +7624,7 @@
 			(uuid "9c7be73f-785d-4f93-a7a8-3495d462d207")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2/519408a1-89cc-4bd2-9b7b-cb03d2ff4d33/91bf94f0-7f00-44b4-9278-0ffa2bbc6ab6"
 					(reference "R19")
 					(unit 1)
@@ -7782,7 +7782,7 @@
 			(uuid "4885cc73-8725-431e-b6e8-2ba4df1f43c0")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2/519408a1-89cc-4bd2-9b7b-cb03d2ff4d33/91bf94f0-7f00-44b4-9278-0ffa2bbc6ab6"
 					(reference "J8")
 					(unit 1)
@@ -8437,7 +8437,7 @@
 			(uuid "2239c52b-4df7-4607-aeef-e673e364bed2")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2/519408a1-89cc-4bd2-9b7b-cb03d2ff4d33/91bf94f0-7f00-44b4-9278-0ffa2bbc6ab6"
 					(reference "#PWR083")
 					(unit 1)
@@ -8516,7 +8516,7 @@
 			(uuid "71a90460-db7c-4d85-9d85-3ebe8c57a262")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2/519408a1-89cc-4bd2-9b7b-cb03d2ff4d33/91bf94f0-7f00-44b4-9278-0ffa2bbc6ab6"
 					(reference "C18")
 					(unit 1)

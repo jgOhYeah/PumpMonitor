@@ -3099,8 +3099,8 @@
 	)
 	(text_box "Note: GPIOs 0, 3, 45 and 46 are strapping pins.\nGPIOs 35, 36 and 37 are connected to PSRAM in modules fitted with it."
 		(exclude_from_sim no)
-		(at 95.25 135.89 0)
-		(size 49.53 7.62)
+		(at 93.98 135.89 0)
+		(size 50.8 7.62)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -8657,7 +8657,7 @@
 			(uuid "aaf3fc72-d15c-4d01-92ba-7602cc76c98a")
 		)
 		(instances
-			(project ""
+			(project "PumpMonitorPCB"
 				(path "/c90c4964-ca1b-44d9-8ea9-8989903af0f2/519408a1-89cc-4bd2-9b7b-cb03d2ff4d33/d8d6cf40-f9ad-44cc-b7dc-bac9eac23749"
 					(reference "#FLG05")
 					(unit 1)
