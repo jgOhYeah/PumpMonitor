@@ -672,7 +672,7 @@
         "HV_{L}"
       ],
       "Net-(PS2-AC{slash}L)": [
-        "HV"
+        "HV_{L}"
       ],
       "Net-(U1-IP+)": [
         "HV"

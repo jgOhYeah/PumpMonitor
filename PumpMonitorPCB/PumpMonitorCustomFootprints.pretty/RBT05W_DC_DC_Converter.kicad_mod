@@ -1,0 +1,191 @@
+(footprint "RBT05W_DC_DC_Converter"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "166e4555-3cd4-4a40-a4f9-3193a388b163")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "RBT05W_DC_DC_Converter"
+		(at 0 -5.334 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "80086628-66e4-4e5b-a0d1-b8f427800701")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0dcc1f83-38b1-4286-a9e5-841b0ff969f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Voltage regulator, DC-DC converter"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "149360ea-a83a-4056-a433-ea71f498f421")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -5.3 -2.4)
+		(end -5.3 5.2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7ded1757-0af1-4e43-9e5d-14cc282228dc")
+	)
+	(fp_line
+		(start 5.3 5.2)
+		(end 5.3 -2.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "602ccc73-391e-4ed3-9982-55f247f5ba24")
+	)
+	(fp_rect
+		(start -5.8 -2.4)
+		(end 5.8 5.2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "c8dfdf45-c0de-45cf-b8a3-704d7c1e8b69")
+	)
+	(fp_rect
+		(start -6.05 -2.65)
+		(end 6.05 5.45)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "989c4f10-9c93-45d1-83e9-68c5bae092c3")
+	)
+	(fp_line
+		(start -5.3 -2.4)
+		(end -5.3 5.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "878f11c7-a50d-477e-92ba-803fb765af46")
+	)
+	(fp_line
+		(start 5.3 5.2)
+		(end 5.3 -2.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3ae1eb32-657b-414f-9116-1b0099811518")
+	)
+	(fp_rect
+		(start -5.8 -2.4)
+		(end 5.8 5.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c0cf2e59-f778-4b04-a76f-93abe6d1597c")
+	)
+	(fp_text user "Need to check view dir!"
+		(at -7.8 2.9 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0301ff69-db71-41d0-977e-13307684827b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -2.794 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "da3a0879-d916-4bf6-bed3-aa9bfbab6cd0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 2.54 0)
+		(size 1.905 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5651a3fb-07f8-4d79-af2e-ee85f095584f")
+	)
+	(pad "2" thru_hole oval
+		(at 0 0)
+		(size 1.905 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "97f8d3f9-b4fd-4028-a30e-9156a473f663")
+	)
+	(pad "3" thru_hole oval
+		(at -2.54 0)
+		(size 1.905 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "98af72be-2fc5-4b2a-ae22-f7d48bf5878c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/PumpMonitorCustomFootprints.pretty/RBT05W_DC_DC_Converter.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
